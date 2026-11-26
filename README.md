@@ -61,5 +61,5 @@ This suggests the dataset is synthetic and that its labels carry no signal in th
 
 ## Author
 
-Chinwe Lilian Ajanwachukwu — MSc Artificial Intelligence Technology, University of Northumbria at Newcastle.
+Chinwe Lilian Ajanwachukwu - MSc Artificial Intelligence Technology, University of Northumbria at Newcastle.
 Contact: chinweajanwachukwu@gmail.com | GitHub: [Chinweajanwachukwu5](https://github.com/Chinweajanwachukwu5)
